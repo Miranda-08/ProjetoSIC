@@ -1,0 +1,11 @@
+[PASS] K1  8 rows on the leaderboard topic, expected 8
+[FAIL] K2  159 counted windows, 23 differ from the reference
+[FAIL] K3  68 late readings, reference 45, symmetric difference 23
+[PASS] K4  counted 9442 + late 68 = 9510, sent 9510
+[PASS] I1  9510 rows, expected 9510
+[PASS] I2  window sum 9442 + late 68 = 9510, sent 9510
+[PASS] I3  latest leaderboard row per athlete
+[PASS] A1  alert for ['a03']
+[PASS] A2  alert for ['a02']
+[PASS] A3  sea-state alert
+[PASS] G1  dashboard found: True, 4 panels, 4 with a query

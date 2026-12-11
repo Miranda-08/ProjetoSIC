@@ -1,0 +1,16 @@
+
+nazare-scoring-engine  | 2026-12-11 00:33:58,770 scoring-engine restored 0 closed windows from nazare.metrics.window
+nazare-scoring-engine  | 2026-12-11 00:34:02,357 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+nazare-scoring-engine  | 2026-12-11 00:34:32,610 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=None open_windows=0
+nazare-scoring-engine  | 2026-12-11 00:35:02,899 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=None open_windows=0
+nazare-scoring-engine  | 2026-12-11 00:35:33,012 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=None open_windows=0
+nazare-scoring-engine  | 2026-12-11 00:36:03,042 scoring-engine stats {'ok': 534, 'late': 0, 'dup': 3, 'ride_applied': 0, 'ride_ignored': 0} watermark=1796949390000 open_windows=16
+nazare-scoring-engine  | 2026-12-11 00:36:33,169 scoring-engine stats {'ok': 2464, 'late': 4, 'dup': 9, 'ride_applied': 3, 'ride_ignored': 0} watermark=1796949510000 open_windows=16
+nazare-scoring-engine  | 2026-12-11 00:37:03,288 scoring-engine stats {'ok': 4382, 'late': 6, 'dup': 14, 'ride_applied': 10, 'ride_ignored': 0} watermark=1796949630000 open_windows=15
+nazare-scoring-engine  | 2026-12-11 00:37:50,803 scoring-engine restored 80 closed windows from nazare.metrics.window
+nazare-scoring-engine  | 2026-12-11 00:37:51,106 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+nazare-scoring-engine  | 2026-12-11 00:38:21,163 scoring-engine stats {'ok': 4527, 'late': 17, 'dup': 15, 'ride_applied': 26, 'ride_ignored': 1} watermark=1796949945000 open_windows=16
+nazare-scoring-engine  | 2026-12-11 00:38:51,674 scoring-engine stats {'ok': 4754, 'late': 20, 'dup': 15, 'ride_applied': 26, 'ride_ignored': 1} watermark=1796950060000 open_windows=0
+nazare-scoring-engine  | 2026-12-11 00:39:21,812 scoring-engine stats {'ok': 4754, 'late': 20, 'dup': 15, 'ride_applied': 26, 'ride_ignored': 1} watermark=1796950060000 open_windows=0
+nazare-scoring-engine  | 2026-12-11 00:39:51,896 scoring-engine stats {'ok': 4754, 'late': 20, 'dup': 15, 'ride_applied': 26, 'ride_ignored': 1} watermark=1796950060000 open_windows=0
+

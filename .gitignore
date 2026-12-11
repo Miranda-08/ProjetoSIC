@@ -1,0 +1,6 @@
+token.env
+secrets/admin-token.json
+__pycache__/
+*.pyc
+desktop.ini
+*.zip

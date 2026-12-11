@@ -1,0 +1,6 @@
+token.env
+secrets/admin-token.json
+evidence/*.tmp
+__pycache__/
+*.pyc
+.venv/

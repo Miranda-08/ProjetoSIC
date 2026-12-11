@@ -1,0 +1,55 @@
+{
+  "zone": "field",
+  "ok": true,
+  "checks": [
+    {
+      "target": "kafka (CLIENT listener)",
+      "address": "kafka:9092",
+      "result": "connected",
+      "intended": "reachable",
+      "as_designed": true
+    },
+    {
+      "target": "scoring-engine",
+      "address": "scoring-engine:9999",
+      "result": "name-not-resolved",
+      "intended": "blocked",
+      "as_designed": true
+    },
+    {
+      "target": "influxdb3-core",
+      "address": "influxdb3-core:8181",
+      "result": "name-not-resolved",
+      "intended": "blocked",
+      "as_designed": true
+    },
+    {
+      "target": "influxdb3-explorer",
+      "address": "influxdb3-explorer:8080",
+      "result": "name-not-resolved",
+      "intended": "blocked",
+      "as_designed": true
+    },
+    {
+      "target": "grafana",
+      "address": "grafana:3000",
+      "result": "name-not-resolved",
+      "intended": "blocked",
+      "as_designed": true
+    },
+    {
+      "target": "webhook",
+      "address": "webhook:8080",
+      "result": "name-not-resolved",
+      "intended": "blocked",
+      "as_designed": true
+    },
+    {
+      "target": "telegraf-ingest",
+      "address": "telegraf-ingest:8080",
+      "result": "name-not-resolved",
+      "intended": "blocked",
+      "as_designed": true
+    }
+  ]
+}

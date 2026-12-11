@@ -1,0 +1,24 @@
+NAME                       IMAGE                                     COMMAND                  SERVICE              CREATED              STATUS                        PORTS
+nazare-alarms-init-1       influxdb:3.12-core                        "bash /setup/setup.sÔÇª"   alarms-init          About a minute ago   Exited (0) 15 seconds ago     
+nazare-explorer            influxdata/influxdb3-ui:1.11.0            "/app-root/entrypoinÔÇª"   influxdb3-explorer   About a minute ago   Up 57 seconds                 127.0.0.1:8888->8080/tcp
+nazare-grafana             grafana/grafana-oss:12.4.3                "/run.sh"                grafana              About a minute ago   Up 56 seconds                 127.0.0.1:3000->3000/tcp
+nazare-influxdb3           influxdb:3.12-core                        "/usr/bin/entrypointÔÇª"   influxdb3-core       About a minute ago   Up About a minute (healthy)   127.0.0.1:8181->8181/tcp
+nazare-influxdb3-init-1    influxdb:3.12-core                        "bash /setup/setup.sÔÇª"   influxdb3-init       About a minute ago   Exited (0) 53 seconds ago     
+nazare-kafka               bitnamilegacy/kafka:4.0.0-debian-12-r10   "/opt/bitnami/scriptÔÇª"   kafka                About a minute ago   Up About a minute (healthy)   127.0.0.1:9094->9094/tcp
+nazare-kafka-init-1        bitnamilegacy/kafka:4.0.0-debian-12-r10   "/bin/bash -c 'set -ÔÇª"   kafka-init           About a minute ago   Exited (0) 2 seconds ago      
+nazare-scoring-engine      nazare-scoring-engine:1.0                 "python -u main.py"      scoring-engine       About a minute ago   Up 2 seconds                  
+nazare-telegraf-edge       telegraf:1.40                             "/usr/bin/tini -- /eÔÇª"   telegraf-edge        About a minute ago   Up 2 seconds                  8092/udp, 8125/udp, 8094/tcp
+nazare-telegraf-ingest-1   telegraf:1.40                             "/usr/bin/tini -- /eÔÇª"   telegraf-ingest      About a minute ago   Up 1 second                   8092/udp, 8125/udp, 8094/tcp
+nazare-webhook             nazare-webhook:1.0                        "python -u webhook_rÔÇª"   webhook              About a minute ago   Up About a minute             
+NAME                       IMAGE                                     COMMAND                  SERVICE              CREATED              STATUS                        PORTS
+nazare-alarms-init-1       influxdb:3.12-core                        "bash /setup/setup.sÔÇª"   alarms-init          About a minute ago   Exited (0) 13 seconds ago     
+nazare-explorer            influxdata/influxdb3-ui:1.11.0            "/app-root/entrypoinÔÇª"   influxdb3-explorer   About a minute ago   Up About a minute             127.0.0.1:8888->8080/tcp
+nazare-grafana             grafana/grafana-oss:12.4.3                "/run.sh"                grafana              About a minute ago   Up About a minute             127.0.0.1:3000->3000/tcp
+nazare-influxdb3           influxdb:3.12-core                        "/usr/bin/entrypointÔÇª"   influxdb3-core       About a minute ago   Up About a minute (healthy)   127.0.0.1:8181->8181/tcp
+nazare-influxdb3-init-1    influxdb:3.12-core                        "bash /setup/setup.sÔÇª"   influxdb3-init       About a minute ago   Exited (0) 22 seconds ago     
+nazare-kafka               bitnamilegacy/kafka:4.0.0-debian-12-r10   "/opt/bitnami/scriptÔÇª"   kafka                About a minute ago   Up About a minute (healthy)   127.0.0.1:9094->9094/tcp
+nazare-kafka-init-1        bitnamilegacy/kafka:4.0.0-debian-12-r10   "/bin/bash -c 'set -ÔÇª"   kafka-init           About a minute ago   Exited (0) 1 second ago       
+nazare-scoring-engine      nazare-scoring-engine:1.0                 "python -u main.py"      scoring-engine       About a minute ago   Up 40 seconds                 
+nazare-telegraf-edge       telegraf:1.40                             "/usr/bin/tini -- /eÔÇª"   telegraf-edge        About a minute ago   Up 40 seconds                 8092/udp, 8125/udp, 8094/tcp
+nazare-telegraf-ingest-1   telegraf:1.40                             "/usr/bin/tini -- /eÔÇª"   telegraf-ingest      About a minute ago   Up 40 seconds                 8092/udp, 8125/udp, 8094/tcp
+nazare-webhook             nazare-webhook:1.0                        "python -u webhook_rÔÇª"   webhook              About a minute ago   Up About a minute             

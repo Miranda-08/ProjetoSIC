@@ -1,0 +1,41 @@
+test_crash_and_replay (test_public.EndToEndTests.test_crash_and_replay)
+Crash at three moments; the second run reads the backlog in large batches (partitions drift apart). ... ok
+test_whole_heat_any_interleaving (test_public.EndToEndTests.test_whole_heat_any_interleaving) ... ok
+test_best_two_of_n (test_public.LeaderboardTests.test_best_two_of_n) ... ok
+test_diff_returns_only_changed_rows (test_public.LeaderboardTests.test_diff_returns_only_changed_rows) ... ok
+test_duplicate_and_stale_messages_change_nothing (test_public.LeaderboardTests.test_duplicate_and_stale_messages_change_nothing) ... ok
+test_higher_revision_wins_in_any_order (test_public.LeaderboardTests.test_higher_revision_wins_in_any_order) ... ok
+test_merge_is_order_insensitive (test_public.LeaderboardTests.test_merge_is_order_insensitive) ... ok
+test_registered_athlete_without_rides_is_listed (test_public.LeaderboardTests.test_registered_athlete_without_rides_is_listed) ... ok
+test_tie_break_best_ride_then_id (test_public.LeaderboardTests.test_tie_break_best_ride_then_id) ... ok
+test_counts_and_stats_are_exact (test_public.WindowTests.test_counts_and_stats_are_exact) ... ok
+test_late_and_duplicate_verdicts (test_public.WindowTests.test_late_and_duplicate_verdicts) ... ok
+test_low_water_holds_back_open_windows (test_public.WindowTests.test_low_water_holds_back_open_windows) ... ok
+test_window_stays_open_during_allowed_lateness (test_public.WindowTests.test_window_stays_open_during_allowed_lateness) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.415s
+
+OK
+[PASS] seed 3      7 min  clean       
+[PASS] seed 3      7 min  crash-early 
+[PASS] seed 3      7 min  crash-mid   
+[PASS] seed 3      7 min  crash-late  
+[PASS] seed 18    10 min  clean       
+[PASS] seed 18    10 min  crash-early 
+[PASS] seed 18    10 min  crash-mid   
+[PASS] seed 18    10 min  crash-late  
+[PASS] seed 1234  10 min  clean       
+[PASS] seed 1234  10 min  crash-early 
+[PASS] seed 1234  10 min  crash-mid   
+[PASS] seed 1234  10 min  crash-late  
+[PASS] seed 555    7 min  clean       
+[PASS] seed 555    7 min  crash-early 
+[PASS] seed 555    7 min  crash-mid   
+[PASS] seed 555    7 min  crash-late  
+[PASS] seed 9      7 min  clean       
+[PASS] seed 9      7 min  crash-early 
+[PASS] seed 9      7 min  crash-mid   
+[PASS] seed 9      7 min  crash-late  
+
+all runs passed

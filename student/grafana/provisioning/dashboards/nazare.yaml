@@ -1,0 +1,14 @@
+# Dashboard provider: every *.json file in dashboard/ becomes a dashboard in the folder "Nazare" when Grafana starts
+# and again whenever the file changes (checked every 10 s).
+apiVersion: 1
+
+providers:
+  - name: nazare
+    orgId: 1
+    folder: Nazare
+    type: file
+    disableDeletion: true
+    allowUiUpdates: true          # lets you prototype in the UI; the file stays the source of truth (see section 4.6)
+    updateIntervalSeconds: 10
+    options:
+      path: /var/lib/grafana/dashboards

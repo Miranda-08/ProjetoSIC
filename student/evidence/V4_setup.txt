@@ -1,0 +1,16 @@
+alarms-init-1  | ok       influxdb3 install package influxdata-plugin-utils>=0.3.0 requests httpx twilio
+alarms-init-1  | ok       influxdb3 create trigger --database nazare --path gh:influxdata/notifier/notifier_plugin.py --trigger-spec request:notify notifier
+alarms-init-1  |          Trigger notifier created successfully
+alarms-init-1  | ok       influxdb3 create trigger --database nazare --path gh:influxdata/threshold_deadman_checks/threshold_deadman_checks_plugin.py --trigger-spec table:athlete_telemetry --trigger-arguments measurement=athlete_telemetry,field_conditions=hr_bpm>185-CRITICAL,senders=http,trigger_count=10,http_webhook_url=http://webhook:8080/alert hr_critical
+alarms-init-1  |          Trigger hr_critical created successfully
+alarms-init-1  | ok       influxdb3 create trigger --database nazare --path gh:influxdata/threshold_deadman_checks/threshold_deadman_checks_plugin.py --trigger-spec table:athlete_window --trigger-arguments measurement=athlete_window,field_conditions=count<20-ERROR,senders=http,trigger_count=1,http_webhook_url=http://webhook:8080/alert signal_lost
+alarms-init-1  |          Trigger signal_lost created successfully
+alarms-init-1  | ok       influxdb3 create trigger --database nazare --path gh:influxdata/threshold_deadman_checks/threshold_deadman_checks_plugin.py --trigger-spec table:buoy_conditions --trigger-arguments measurement=buoy_conditions,field_conditions=hs_m>8-WARN,senders=http,trigger_count=3,http_webhook_url=http://webhook:8080/alert hs_advisory
+alarms-init-1  |          Trigger hs_advisory created successfully
+alarms-init-1  | alarms are ready
+alarms-init-1  | ok       influxdb3 install package influxdata-plugin-utils>=0.3.0 requests httpx twilio
+alarms-init-1  | exists   influxdb3 create trigger --database nazare --path gh:influxdata/notifier/notifier_plugin.py --trigger-spec request:notify notifier
+alarms-init-1  | exists   influxdb3 create trigger --database nazare --path gh:influxdata/threshold_deadman_checks/threshold_deadman_checks_plugin.py --trigger-spec table:athlete_telemetry --trigger-arguments measurement=athlete_telemetry,field_conditions=hr_bpm>185-CRITICAL,senders=http,trigger_count=10,http_webhook_url=http://webhook:8080/alert hr_critical
+alarms-init-1  | exists   influxdb3 create trigger --database nazare --path gh:influxdata/threshold_deadman_checks/threshold_deadman_checks_plugin.py --trigger-spec table:athlete_window --trigger-arguments measurement=athlete_window,field_conditions=count<20-ERROR,senders=http,trigger_count=1,http_webhook_url=http://webhook:8080/alert signal_lost
+alarms-init-1  | exists   influxdb3 create trigger --database nazare --path gh:influxdata/threshold_deadman_checks/threshold_deadman_checks_plugin.py --trigger-spec table:buoy_conditions --trigger-arguments measurement=buoy_conditions,field_conditions=hs_m>8-WARN,senders=http,trigger_count=3,http_webhook_url=http://webhook:8080/alert hs_advisory
+alarms-init-1  | alarms are ready

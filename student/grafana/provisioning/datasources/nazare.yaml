@@ -1,0 +1,19 @@
+# Grafana data source, provisioned from a file so that nobody has to click it together.
+# The token is read from the container environment (token.env is passed to the service by compose.yaml);
+# it is never written in this file.
+apiVersion: 1
+
+datasources:
+  - name: Nazare InfluxDB 3 (SQL)
+    uid: nazare-influxdb          # dashboards refer to this uid; do not change it
+    type: influxdb
+    access: proxy
+    url: http://influxdb3-core:8181
+    isDefault: true
+    jsonData:
+      version: SQL                # SQL = Flight SQL over HTTP/2, the native language of InfluxDB 3
+      dbName: nazare
+      httpMode: POST
+      insecureGrpc: true          # plain HTTP inside the private storage network: no TLS on the gRPC channel
+    secureJsonData:
+      token: $INFLUX3_TOKEN

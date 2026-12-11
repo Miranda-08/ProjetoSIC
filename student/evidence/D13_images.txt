@@ -1,0 +1,40 @@
+CONTAINER                  REPOSITORY                TAG                   PLATFORM            IMAGE ID            SIZE                CREATED
+nazare-alarms-init-1       influxdb                  3.12-core             linux/amd64         f8cd424eff20        651MB               7 days ago
+nazare-explorer            influxdata/influxdb3-ui   1.11.0                linux/amd64         6e98060f6a75        186MB               2 months ago
+nazare-grafana             grafana/grafana-oss       12.4.3                linux/amd64         2e986801428c        1.15GB              7 months ago
+nazare-influxdb3           influxdb                  3.12-core             linux/amd64         f8cd424eff20        651MB               7 days ago
+nazare-influxdb3-init-1    influxdb                  3.12-core             linux/amd64         f8cd424eff20        651MB               7 days ago
+nazare-kafka               bitnamilegacy/kafka       4.0.0-debian-12-r10   linux/amd64         aa0b2aee8c56        713MB               16 months ago
+nazare-kafka-init-1        bitnamilegacy/kafka       4.0.0-debian-12-r10   linux/amd64         aa0b2aee8c56        713MB               16 months ago
+nazare-scoring-engine      nazare-scoring-engine     1.0                   linux/amd64         68ee6317e187        208MB               About an hour ago
+nazare-telegraf-edge       telegraf                  1.40                  linux/amd64         ed12bf60e0d6        773MB               2 weeks ago
+nazare-telegraf-ingest-1   telegraf                  1.40                  linux/amd64         ed12bf60e0d6        773MB               2 weeks ago
+nazare-webhook             nazare-webhook            1.0                   linux/amd64         b769d2369032        187MB               About an hour ago
+REPOSITORY                TAG                   DIGEST                                                                    IMAGE ID       CREATED             SIZE
+nazare-verify             1.0                   sha256:8188d41337f5f16e27af4256af578ff37f17f5824844cdcedd503c6114d271e3   8188d41337f5   54 minutes ago      208MB
+nazare-simulator          1.0                   sha256:e00480fa104f91aa86375f45af837b643c549b181a00b30b1866dcf1358977e4   e00480fa104f   59 minutes ago      208MB
+nazare-scoring-engine     1.0                   sha256:68ee6317e187acb1e05725c53cddaf45bc5f50549396d91021bdab47bdb154f1   68ee6317e187   About an hour ago   208MB
+nazare-probe              1.0                   sha256:9f84d4269a9d23b89ec3aa5c3f03eb0197505915720dfbc315014cba037628ef   9f84d4269a9d   About an hour ago   187MB
+nazare-webhook            1.0                   sha256:b769d23690323001f2149b69be413aafbdd8279483fc5bc8c2a156a2a5d61656   b769d2369032   About an hour ago   187MB
+influxdb                  3.12-core             sha256:f8cd424eff20b584ce41b1ee72959261c4d1b700d2a97c0d21ff1b173b9b1b81   f8cd424eff20   7 days ago          653MB
+telegraf                  1.40                  sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a   ed12bf60e0d6   2 weeks ago         780MB
+python                    3.12-slim             sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016   5b5fe805d367   2 weeks ago         179MB
+mariadb                   latest                sha256:0e4bb0f339feba125d1154fbacd36c16ec8518f52e44e1f82ecec7d6771caf39   0e4bb0f339fe   7 weeks ago         516MB
+docker                    dind                  sha256:3e5756e2b6dad6a5f1f5deacf0a19f9eaa2581b76ae092b2d4a118162e1d4d4e   3e5756e2b6da   7 weeks ago         462MB
+phpmyadmin                latest                sha256:da3c72f9886fca93037b740c93fe1697a7924fe6790a58733814cee61ec49af8   da3c72f9886f   2 months ago        821MB
+httpd                     latest                sha256:c842ac797bd1fe8b3cd26d002ac9d948aa2814097544600600b35aef42e6785a   c842ac797bd1   2 months ago        177MB
+influxdata/influxdb3-ui   1.11.0                sha256:6e98060f6a758524fdf18522c78732aed9d73836b2f1d2ffa3d7d03ee5edc503   6e98060f6a75   2 months ago        186MB
+python-test-env           2.0                   sha256:05b0c363cda1fef6ab55b1e3268e15b268329dea5714549eda9d2d46ee4187aa   05b0c363cda1   2 months ago        1.61GB
+python-test               1.0                   sha256:ee985d443ebb4a3d6370daca3ca03280deb108909a9c396c1ff10daf4b6df243   ee985d443ebb   2 months ago        1.61GB
+pl6-app                   latest                sha256:5c3d20dcdc743635ad5a308c73aa49e60be1b6cbc7ad5f61ccfd1f7ed7fa9d3b   5c3d20dcdc74   2 months ago        1.61GB
+python-test-env           1.0                   sha256:0d8919b674b059b92e841d0d1a5c43074bae6e279b65beb2fb49faf7ad692233   0d8919b674b0   2 months ago        1.61GB
+miranda08/sic03           1.0                   sha256:ca90aca4e6cda362eb13d1fae13b63cbcd6e6abf809800b258817b875cd74aa0   ca90aca4e6cd   2 months ago        1.61GB
+python                    3                     sha256:be8ccd085666c34273c9dc5607c9842f8b2e3116128aae45148ce164c07ce09d   be8ccd085666   2 months ago        1.63GB
+eclipse-mosquitto         latest                sha256:38c0da4f2ef84284d47b3b3eeea1cb3bdeabe81ee10caf0cd5c5ff61ee3ea408   38c0da4f2ef8   2 months ago        41.8MB
+alpine                    latest                sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6   294b683cb724   2 months ago        13MB
+portainer/portainer-ce    latest                sha256:4d616db18cfeb5dd41a69c0958bc825c84483ea9cde1106eb82a5d26f3bd8b0e   4d616db18cfe   2 months ago        201MB
+grafana/grafana-oss       12.4.3                sha256:2e986801428cd689c2358605289c90ab37d2b39e24808874971f54c99bcdc412   2e986801428c   7 months ago        1.15GB
+efrecon/mqtt-client       latest                sha256:6136d3d0843aa78701cae7c76b054148727a6fe7e12714405315279acd81b48f   6136d3d0843a   10 months ago       11.3MB
+antoniohowcroft/python    3.13-slim-trixie      sha256:7dc1080f33797266ad08425cdda1f38d6f92e0b3763ee2d2f9b61f48a5e57bb3   7dc1080f3379   15 months ago       176MB
+python                    3.13.7-slim           sha256:5f55cdf0c5d9dc1a415637a5ccc4a9e18663ad203673173b8cda8f8dcacef689   5f55cdf0c5d9   16 months ago       177MB
+bitnamilegacy/kafka       4.0.0-debian-12-r10   sha256:aa0b2aee8c5610dd1d18d48b4f1df0dbe3267b5d4c338d36c9af9cbf0529c0b0   aa0b2aee8c56   16 months ago       713MB

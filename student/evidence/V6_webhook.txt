@@ -1,0 +1,26 @@
+nazare-webhook  | Webhook receiver listening on :8080
+nazare-webhook  | [2026-12-10T02:51:11+00:00] ALERT on /alert
+nazare-webhook  | {
+nazare-webhook  |   "message": "[CRITICAL] InfluxDB 3 alert triggered. Condition hr_bpm > 185 matched 10 times(193.0) ÔÇö matched in row athlete_telemetry:hr_bpm:CRITICAL:athlete_id=a01:heat_id=H1:phase=wipeout."
+nazare-webhook  | }
+nazare-webhook  | 
+nazare-webhook  | [2026-12-10T02:51:11+00:00] ALERT on /alert
+nazare-webhook  | {
+nazare-webhook  |   "message": "[CRITICAL] InfluxDB 3 alert triggered. Condition hr_bpm > 185 matched 10 times(191.3) ÔÇö matched in row athlete_telemetry:hr_bpm:CRITICAL:athlete_id=a01:heat_id=H1:phase=wipeout."
+nazare-webhook  | }
+nazare-webhook  | 
+nazare-webhook  | [2026-12-10T02:51:11+00:00] ALERT on /alert
+nazare-webhook  | {
+nazare-webhook  |   "message": "[ERROR] InfluxDB 3 alert triggered. Condition count < 20 matched 1 times(0) ÔÇö matched in row athlete_window:count:ERROR:athlete_id=a04:heat_id=H1."
+nazare-webhook  | }
+nazare-webhook  | 
+nazare-webhook  | [2026-12-10T02:51:27+00:00] ALERT on /alert
+nazare-webhook  | {
+nazare-webhook  |   "message": "[WARN] InfluxDB 3 alert triggered. Condition hs_m > 8 matched 3 times(10.38) ÔÇö matched in row buoy_conditions:hs_m:WARN:buoy_id=b01."
+nazare-webhook  | }
+nazare-webhook  | 
+nazare-webhook  | [2026-12-10T02:51:31+00:00] ALERT on /alert
+nazare-webhook  | {
+nazare-webhook  |   "message": "[WARN] InfluxDB 3 alert triggered. Condition hs_m > 8 matched 3 times(10.18) ÔÇö matched in row buoy_conditions:hs_m:WARN:buoy_id=b01."
+nazare-webhook  | }
+nazare-webhook  | 

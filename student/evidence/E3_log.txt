@@ -1,0 +1,38 @@
+
+GROUP                          TOPIC                          PARTITION  NEW-OFFSET     
+scoring-engine                 nazare.athlete.telemetry       3          0              
+scoring-engine                 nazare.athlete.telemetry       1          0              
+scoring-engine                 nazare.athlete.telemetry       2          0              
+scoring-engine                 nazare.athlete.telemetry       0          0              
+
+GROUP           TOPIC                    PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+scoring-engine  nazare.buoy.conditions   0          141             141             0               -               -               -
+scoring-engine  nazare.athlete.telemetry 3          3607            3607            0               -               -               -
+scoring-engine  nazare.athlete.telemetry 1          2402            2402            0               -               -               -
+scoring-engine  nazare.athlete.telemetry 2          1202            1202            0               -               -               -
+scoring-engine  nazare.athlete.telemetry 0          2316            2316            0               -               -               -
+nazare-scoring-engine  | 2026-12-10 03:04:27,110 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.18.0.2', 9092)]>: Broker version identified as 2.6
+nazare-scoring-engine  | 2026-12-10 03:04:27,111 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Connection complete.
+nazare-scoring-engine  | 2026-12-10 03:04:27,116 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.18.0.2', 9092)]>: connecting to kafka:9092 [('172.18.0.2', 9092) IPv4]
+nazare-scoring-engine  | 2026-12-10 03:04:27,117 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Connection complete.
+nazare-scoring-engine  | 2026-12-10 03:04:27,117 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Closing connection. 
+nazare-scoring-engine  | 2026-12-10 03:04:27,222 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=3) to offset 0.
+nazare-scoring-engine  | 2026-12-10 03:04:27,222 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=2) to offset 0.
+nazare-scoring-engine  | 2026-12-10 03:04:27,222 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=1) to offset 0.
+nazare-scoring-engine  | 2026-12-10 03:04:27,222 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=0) to offset 0.
+nazare-scoring-engine  | 2026-12-10 03:04:27,273 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Closing connection. 
+nazare-scoring-engine  | 2026-12-10 03:04:27,273 scoring-engine restored 160 closed windows from nazare.metrics.window
+nazare-scoring-engine  | 2026-12-10 03:04:27,278 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.18.0.2', 9092)]>: connecting to kafka:9092 [('172.18.0.2', 9092) IPv4]
+nazare-scoring-engine  | 2026-12-10 03:04:27,279 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Connection complete.
+nazare-scoring-engine  | 2026-12-10 03:04:27,279 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Closing connection. 
+nazare-scoring-engine  | 2026-12-10 03:04:27,383 kafka.cluster Coordinator for group/scoring-engine is BrokerMetadata(nodeId='coordinator-1', host='kafka', port=9092, rack=None)
+nazare-scoring-engine  | 2026-12-10 03:04:27,383 kafka.coordinator Discovered coordinator coordinator-1 for group scoring-engine
+nazare-scoring-engine  | 2026-12-10 03:04:27,384 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connecting> [IPv4 ('172.18.0.2', 9092)]>: connecting to kafka:9092 [('172.18.0.2', 9092) IPv4]
+nazare-scoring-engine  | 2026-12-10 03:04:27,385 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Connection complete.
+nazare-scoring-engine  | 2026-12-10 03:04:27,512 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+nazare-scoring-engine  | 2026-12-10 03:04:27,515 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
+nazare-scoring-engine  | 2026-12-10 03:04:27,515 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
+nazare-scoring-engine  | 2026-12-10 03:04:27,515 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
+nazare-scoring-engine  | 2026-12-10 03:04:27,652 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.18.0.2', 9092)]>: connecting to kafka:9092 [('172.18.0.2', 9092) IPv4]
+nazare-scoring-engine  | 2026-12-10 03:04:27,652 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Connection complete.
+nazare-scoring-engine  | 2026-12-10 03:04:27,652 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.18.0.2', 9092)]>: Closing connection. 

@@ -1,0 +1,27 @@
+
+GROUP                   TOPIC                    PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-telemetry nazare.athlete.telemetry 3          1062            1792            730             Telegraf-59b340df-3b26-4e81-a3a7-e9f176961c0f /172.18.0.5     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 1          710             1253            543             Telegraf-59b340df-3b26-4e81-a3a7-e9f176961c0f /172.18.0.5     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 2          354             629             275             Telegraf-59b340df-3b26-4e81-a3a7-e9f176961c0f /172.18.0.5     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 0          708             1253            545             Telegraf-59b340df-3b26-4e81-a3a7-e9f176961c0f /172.18.0.5     Telegraf
+telegraf-ingest-1  | 2026-12-11T00:50:10Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-11T00:50:10Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:10Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:14Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-11T00:50:14Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:14Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:18Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-11T00:50:18Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:18Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:22Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-11T00:50:22Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:22Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:26Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-11T00:50:26Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-11T00:50:26Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+
+GROUP                   TOPIC                    PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-telemetry nazare.athlete.telemetry 3          3521            3521            0               Telegraf-59b340df-3b26-4e81-a3a7-e9f176961c0f /172.18.0.5     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 1          2407            2407            0               Telegraf-59b340df-3b26-4e81-a3a7-e9f176961c0f /172.18.0.5     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 2          1207            1207            0               Telegraf-59b340df-3b26-4e81-a3a7-e9f176961c0f /172.18.0.5     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 0          2408            2408            0               Telegraf-59b340df-3b26-4e81-a3a7-e9f176961c0f /172.18.0.5     Telegraf

@@ -1,0 +1,14 @@
+
+nazare-scoring-engine  | 2026-12-11 01:03:29,653 scoring-engine restored 0 closed windows from nazare.metrics.window
+nazare-scoring-engine  | 2026-12-11 01:03:33,970 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+nazare-scoring-engine  | 2026-12-11 01:04:04,519 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=None open_windows=0
+nazare-scoring-engine  | 2026-12-11 01:04:35,109 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=None open_windows=0
+nazare-scoring-engine  | 2026-12-11 01:05:05,560 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=None open_windows=0
+nazare-scoring-engine  | 2026-12-11 01:05:35,597 scoring-engine stats {'ok': 1251, 'late': 5, 'dup': 1, 'ride_applied': 0, 'ride_ignored': 0} watermark=1796951205000 open_windows=8
+nazare-scoring-engine  | 2026-12-11 01:06:05,622 scoring-engine stats {'ok': 3163, 'late': 20, 'dup': 3, 'ride_applied': 6, 'ride_ignored': 0} watermark=1796951325000 open_windows=8
+nazare-scoring-engine  | 2026-12-11 01:06:35,633 scoring-engine stats {'ok': 4980, 'late': 35, 'dup': 8, 'ride_applied': 12, 'ride_ignored': 0} watermark=1796951445000 open_windows=8
+nazare-scoring-engine  | 2026-12-11 01:07:05,639 scoring-engine stats {'ok': 6887, 'late': 47, 'dup': 12, 'ride_applied': 17, 'ride_ignored': 4} watermark=1796951565000 open_windows=8
+nazare-scoring-engine  | 2026-12-11 01:07:35,760 scoring-engine stats {'ok': 8804, 'late': 57, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 5} watermark=1796951685000 open_windows=8
+nazare-scoring-engine  | 2026-12-11 01:08:05,886 scoring-engine stats {'ok': 9442, 'late': 69, 'dup': 20, 'ride_applied': 26, 'ride_ignored': 5} watermark=1796951795000 open_windows=0
+nazare-scoring-engine  | 2026-12-11 01:08:36,334 scoring-engine stats {'ok': 9442, 'late': 69, 'dup': 20, 'ride_applied': 26, 'ride_ignored': 5} watermark=1796951830000 open_windows=0
+
